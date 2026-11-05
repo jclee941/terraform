@@ -10,18 +10,6 @@
 # Runner value visibility-split: self-hosted for private repos, ubuntu-latest otherwise.
 
 direct:
-  - file: 10_pr-review.yml
-    name: PR Review (CLIProxyAPI)
-    trigger: pull_request
-    purpose: Automated AI code review for non-draft, non-Dependabot PRs
-    runner: visibility-split
-
-  - file: 11_security-pr-review.yml
-    name: Security Audit
-    trigger: pull_request_target
-    purpose: Security-focused PR review
-    runner: visibility-split
-
   - file: 24_release-notes.yml
     name: Release Notes Generator
     trigger: push (v* tags), workflow_dispatch
