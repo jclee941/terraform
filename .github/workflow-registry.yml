@@ -14,7 +14,7 @@ direct:
     name: Release Notes Generator
     trigger: push (v* tags), workflow_dispatch
     purpose: Generate categorized release notes and create or update the release
-    runner: visibility-split
+    runner: ubuntu-24.04
 
   - file: 25_release-publish.yml
     name: Release Publish
